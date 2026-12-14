@@ -4,6 +4,15 @@ All notable changes to this mod are documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [1.7.0-adaptive] - 2026-12-14
+
+Forge 1.20.1 adaptive fork of [PR #8](https://github.com/Pocky-l/dhturbo/pull/8), based on upstream 1.6.5.
+
+- Pick a biome at the exposed island or cavern floor. End noise settings and end stone select vertical profiles even with skylight. The terrain accuracy check still decides whether Turbo may generate the dimension.
+- Reuse neighbouring biome samples across decoration steps and chunks. Sample multiple heights for modded profiles and replay eligible canopy features with their original sorted indices. Virtual levels handle chunk checks and discard scheduled ticks.
+- In DH 3.4, prevent cave culling from extending an opaque span across a gap of at least 32 blocks. This targets walls under floating islands without changing world blocks or global vertical quality.
+- Custom generators such as Twilight Forest continue to use Distant Horizons. OpenCL terrain generation remains inactive. Replace the previous Turbo jar with this one.
+
 ## [1.6.6-adaptive] - 2026-12-14
 
 Forge 1.20.1 build of [PR #8](https://github.com/Pocky-l/dhturbo/pull/8) on upstream 1.6.5.

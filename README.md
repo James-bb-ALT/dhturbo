@@ -4,13 +4,14 @@
 
 <h1 align="center">Turbo for Distant Horizons</h1>
 
-## Adaptive fork 1.6.6-adaptive
+## Adaptive fork 1.7.0-adaptive
 
-Forge 1.20.1 build of [PR #8](https://github.com/Pocky-l/dhturbo/pull/8) on upstream 1.6.5.
+Forge 1.20.1 adaptive fork of [PR #8](https://github.com/Pocky-l/dhturbo/pull/8), based on upstream 1.6.5.
 
-- Includes the upstream Distant Horizons 3.4.1 request mixin fix and worker cleanup.
-- Retains the PR's surface sampling and cave handling changes. Adaptive sampling and feature scanning helpers are included as submitted, without enabling new generation modes by default.
-- Replace the official Turbo jar with this build. Do not load both.
+- Pick a biome at the exposed island or cavern floor. End noise settings and end stone select vertical profiles even with skylight. The terrain accuracy check still decides whether Turbo may generate the dimension.
+- Reuse neighbouring biome samples across decoration steps and chunks. Sample multiple heights for modded profiles and replay eligible canopy features with their original sorted indices. Virtual levels handle chunk checks and discard scheduled ticks.
+- In DH 3.4, prevent cave culling from extending an opaque span across a gap of at least 32 blocks. This targets walls under floating islands without changing world blocks or global vertical quality.
+- Custom generators such as Twilight Forest continue to use Distant Horizons. OpenCL terrain generation remains inactive. Replace the previous Turbo jar with this one.
 
 <p align="center">
   <b>Distant terrain several times faster</b> - an addon for <a href="https://www.curseforge.com/minecraft/mc-mods/distant-horizons">Distant Horizons</a> that builds distant terrain straight from the world noise, with the game's own trees and structures.
