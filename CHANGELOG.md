@@ -4,6 +4,14 @@ All notable changes to this mod are documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [1.6.6-adaptive] - 2026-12-14
+
+Forge 1.20.1 build of [PR #8](https://github.com/Pocky-l/dhturbo/pull/8) on upstream 1.6.5.
+
+- Includes the upstream Distant Horizons 3.4.1 request mixin fix and worker cleanup.
+- Retains the PR's surface sampling and cave handling changes. Adaptive sampling and feature scanning helpers are included as submitted, without enabling new generation modes by default.
+- Replace the official Turbo jar with this build. Do not load both.
+
 ## [1.6.5] - Unreleased
 ### Fixed
 - The game no longer crashes on joining a world with Distant Horizons 3.4.1

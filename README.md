@@ -4,6 +4,14 @@
 
 <h1 align="center">Turbo for Distant Horizons</h1>
 
+## Adaptive fork 1.6.6-adaptive
+
+Forge 1.20.1 build of [PR #8](https://github.com/Pocky-l/dhturbo/pull/8) on upstream 1.6.5.
+
+- Includes the upstream Distant Horizons 3.4.1 request mixin fix and worker cleanup.
+- Retains the PR's surface sampling and cave handling changes. Adaptive sampling and feature scanning helpers are included as submitted, without enabling new generation modes by default.
+- Replace the official Turbo jar with this build. Do not load both.
+
 <p align="center">
   <b>Distant terrain several times faster</b> - an addon for <a href="https://www.curseforge.com/minecraft/mc-mods/distant-horizons">Distant Horizons</a> that builds distant terrain straight from the world noise, with the game's own trees and structures.
 </p>
